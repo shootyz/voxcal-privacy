@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VoxCal Datenschutz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf9fc;
+    --surface: #ffffff;
+    --text: #1d1b24;
+    --text-muted: #6b6775;
+    --accent: #b0298a;
+    --accent-soft: #b0298a1a;
+    --border: #e8e5ee;
+    --gradient: linear-gradient(90deg, #fe8b0a, #da3282, #c32d8f, #4a63df);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17151c;
+      --surface: #201d28;
+      --text: #f1eff5;
+      --text-muted: #a39fb0;
+      --accent: #f0559f;
+      --accent-soft: #f0559f26;
+      --border: #322d3d;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    margin: 0;
+    padding: 0;
+  }
+
+  .bar { height: 5px; background: var(--gradient); }
+
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+
+  header.doc-head { margin-bottom: 2.75rem; }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 1.1rem;
+  }
+
+  h1 {
+    font-family: "Fraunces", ui-serif, Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.6rem;
+  }
+
+  .subtitle { color: var(--text-muted); font-size: 1.02rem; margin: 0; }
+
+  h2 {
+    font-family: "Fraunces", ui-serif, Georgia, serif;
+    font-weight: 600;
+    font-size: 1.32rem;
+    letter-spacing: -0.005em;
+    margin: 0 0 0.7rem;
+  }
+
+  section { padding: 1.9rem 0; border-top: 1px solid var(--border); }
+  p { margin: 0 0 0.9rem; max-width: 62ch; }
+  p:last-child { margin-bottom: 0; }
+  strong { font-weight: 600; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+  .meta-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.1rem 1.3rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.35rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  .meta-card dt { color: var(--text-muted); }
+  .meta-card dd { margin: 0; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 2.5rem 1.25rem 4rem; }
+  }
+</style>
+</head>
+<body>
+<div class="bar" aria-hidden="true"></div>
+<div class="page">
+  <header class="doc-head">
+    <span class="eyebrow">Datenschutzerklärung</span>
+    <h1>VoxCal</h1>
+    <p class="subtitle">Sprachgesteuerte Erinnerungen &amp; Kalendertermine für iPhone</p>
+  </header>
+
+  <div class="meta-card" style="margin-bottom: 1.5rem;">
+    <dt>Verantwortlich</dt>
+    <dd>Niklaus Thomi</dd>
+    <dt>Adresse</dt>
+    <dd>Bahnhofstrasse 31, 3111 Tägertschi, Schweiz</dd>
+    <dt>Kontakt</dt>
+    <dd><a href="mailto:info@nikthomi.ch">info@nikthomi.ch</a></dd>
+  </div>
+
+  <section>
+    <h2>Grundsatz</h2>
+    <p>VoxCal ist eine rein lokale App. Es werden <strong>keine Daten an den Entwickler oder an Dritte übermittelt</strong>. Alles, was du mit VoxCal erstellst, bleibt auf deinem Gerät bzw. in den Diensten, die du selbst dafür ausgewählt hast (z.&nbsp;B. dein iCloud- oder Google-Kalender).</p>
+  </section>
+
+  <section>
+    <h2>Mikrofon &amp; Spracherkennung</h2>
+    <p>VoxCal nutzt Apples Speech-Framework, um gesprochenen Text in Schrift umzuwandeln — wo möglich direkt auf dem Gerät, andernfalls über Apples eigene Server. Die erkannten Texte werden ausschliesslich zur Erstellung von Erinnerungen und Kalendereinträgen verwendet. VoxCal selbst speichert oder überträgt diese Texte nicht.</p>
+  </section>
+
+  <section>
+    <h2>Kalenderzugriff</h2>
+    <p>VoxCal liest und schreibt Termine nur in die Kalender, die du auf deinem Gerät bereits eingerichtet hast (z.&nbsp;B. iCloud, Google). Es findet keine Übertragung an den Entwickler statt.</p>
+  </section>
+
+  <section>
+    <h2>Erinnerungen</h2>
+    <p>Erinnerungen werden ausschliesslich lokal auf deinem Gerät gespeichert.</p>
+  </section>
+
+  <section>
+    <h2>Mitteilungen</h2>
+    <p>Benachrichtigungen werden lokal auf deinem Gerät geplant, ohne Serverkommunikation.</p>
+  </section>
+
+  <section>
+    <h2>Tracking &amp; Werbung</h2>
+    <p>VoxCal setzt keine Analyse- oder Tracking-Tools ein, zeigt keine Werbung an und gibt keine Daten an Dritte weiter.</p>
+  </section>
+
+  <section>
+    <h2>Änderungen</h2>
+    <p>Diese Datenschutzerklärung kann bei Weiterentwicklung der App angepasst werden. Massgeblich ist stets die zum jeweiligen Zeitpunkt hier veröffentlichte Fassung.</p>
+  </section>
+
+  <footer>
+    <span>Stand: August 2026</span>
+    <span><a href="mailto:info@nikthomi.ch">info@nikthomi.ch</a></span>
+  </footer>
+</div>
+</body>
+</html>
